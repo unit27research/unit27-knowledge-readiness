@@ -2,6 +2,21 @@
 
 ## U27-S08 Knowledge Readiness
 
+### v0.1.2
+
+Status: public footprint cleanup
+
+Date: 2026-05-23
+
+## Summary
+
+This patch aligns the repository with the updated Unit27 public footprint:
+
+- Adds GitHub Actions CI for tests, CLI checks, JSON validation, public-release verification, wheel build, and wheel inspection.
+- Normalizes release status language with the rest of the Unit27 public field-kit suite.
+- Cleans the suite-integration patch note now that Knowledge Readiness is incorporated.
+- Aligns package metadata and runtime version at `0.1.2`.
+
 ### v0.1.1
 
 Status: public wording cleanup

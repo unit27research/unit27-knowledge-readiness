@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "unit27-knowledge-readiness"
-version = "0.1.1"
+version = "0.1.2"
 description = "Unit27 field kit for classifying internal knowledge before handoff, automation, onboarding, memory, or public proof."
 readme = "README.md"
 requires-python = ">=3.10"
