@@ -1,0 +1,68 @@
+{
+  "packet_id": "u27-s08-public-release-001",
+  "status": "public_release",
+  "scenario": "Initial public incorporation of Knowledge Readiness into the Unit27 field-kit suite",
+  "suite_position": "Stack Engine -> Context Engine -> Knowledge Readiness -> Handoff Engine -> Eval Bench -> Proof Ledger -> Boundary Engine -> u27-check",
+  "items": [
+    {
+      "id": "KR-PR-001",
+      "claim": "Knowledge Readiness belongs between Context Engine and Handoff Engine when it changes downstream handoffs.",
+      "source": "docs/validation-log.md and docs/suite-integration.md",
+      "readiness_status": "verified",
+      "allowed_use": ["suite integration", "public README language"],
+      "blocked_use": ["renumbering existing structural classes"],
+      "owner_or_reviewer": "Unit27 release reviewer",
+      "review_trigger": "Before suite index update",
+      "handoff_impact": "Handoff may use OPERATING_POSITION 03/08 while preserving U27-S08 as structural class.",
+      "notes": "Existing public structural class numbers remain stable."
+    },
+    {
+      "id": "KR-PR-002",
+      "claim": "Knowledge Readiness solves AI memory.",
+      "source": "docs/claim-boundaries.md",
+      "readiness_status": "disputed",
+      "allowed_use": ["blocked-claim example"],
+      "blocked_use": ["README", "public release copy", "social post", "founder memo"],
+      "owner_or_reviewer": "Boundary reviewer",
+      "review_trigger": "Any public-facing wording pass",
+      "handoff_impact": "Handoff must replace solved-memory language with classification-before-handoff language.",
+      "notes": "This kit is a readiness gate, not a memory system."
+    },
+    {
+      "id": "KR-PR-003",
+      "claim": "Internal tests show Knowledge Readiness changed handoffs across multiple workflow types.",
+      "source": "docs/validation-log.md",
+      "readiness_status": "source-anchored",
+      "allowed_use": ["public proof packet", "release notes"],
+      "blocked_use": ["market validation claim", "enterprise-readiness claim"],
+      "owner_or_reviewer": "Proof reviewer",
+      "review_trigger": "Before claiming external validation",
+      "handoff_impact": "Handoff may cite internal validation, but must not claim market validation.",
+      "notes": "Internal validation supports release, not category dominance."
+    },
+    {
+      "id": "KR-PR-004",
+      "claim": "Knowledge Readiness should replace Context Engine, Handoff Engine, or Boundary Engine.",
+      "source": "README.md and docs/suite-integration.md",
+      "readiness_status": "disputed",
+      "allowed_use": ["blocked-scope example"],
+      "blocked_use": ["suite positioning", "README", "field-kit map"],
+      "owner_or_reviewer": "Suite reviewer",
+      "review_trigger": "Before suite index update",
+      "handoff_impact": "Handoff must preserve neighboring kit responsibilities.",
+      "notes": "The kit only classifies what context is allowed to become."
+    },
+    {
+      "id": "KR-PR-005",
+      "claim": "Knowledge Readiness has a runnable CLI surface aligned to the Unit27 field-kit suite.",
+      "source": "pyproject.toml, src/knowledge_readiness, tests, scripts/verify_public_release.py",
+      "readiness_status": "action-ready",
+      "allowed_use": ["public release", "suite index inclusion"],
+      "blocked_use": ["production reliability claim"],
+      "owner_or_reviewer": "Unit27 release reviewer",
+      "review_trigger": "Before package version bump",
+      "handoff_impact": "Handoff may include the repo in the suite after tests, public verifier, and wheel verifier pass.",
+      "notes": "The CLI writes manifest, packet, and proof-case artifacts."
+    }
+  ]
+}

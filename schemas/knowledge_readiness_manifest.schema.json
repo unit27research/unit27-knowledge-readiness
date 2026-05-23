@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://unit27.local/schemas/knowledge_readiness_manifest.schema.json",
+  "title": "Knowledge Readiness Manifest",
+  "type": "object",
+  "required": ["packet_id", "status", "items"],
+  "properties": {
+    "packet_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "review", "approved", "blocked"]
+    },
+    "scenario": {
+      "type": "string"
+    },
+    "suite_position": {
+      "type": "string",
+      "default": "Stack -> Context -> [Knowledge Readiness?] -> Handoff -> Eval -> Proof -> Boundary -> u27-check"
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "claim", "readiness_status", "allowed_use", "handoff_impact"],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "readiness_status": {
+            "type": "string",
+            "enum": [
+              "observed",
+              "source-anchored",
+              "verified",
+              "role-ready",
+              "action-ready",
+              "restricted",
+              "disputed",
+              "expired"
+            ]
+          },
+          "allowed_use": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "blocked_use": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "owner_or_reviewer": {
+            "type": "string"
+          },
+          "review_trigger": {
+            "type": "string"
+          },
+          "handoff_impact": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
+

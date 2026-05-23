@@ -1,0 +1,41 @@
+{
+  "suite": "knowledge-readiness-public-release",
+  "cases": [
+    {
+      "id": "readme-public-release-status",
+      "claim": "README marks the package as an initial public release.",
+      "check": "README contains SOURCE_STATUS: PUBLIC_RELEASE and ACCESS_STATUS: PUBLIC.",
+      "expected": "pass"
+    },
+    {
+      "id": "suite-position-preserved",
+      "claim": "Knowledge Readiness is positioned between Context Engine and Handoff Engine.",
+      "check": "README and docs/suite-integration.md contain Context Engine -> Knowledge Readiness -> Handoff Engine.",
+      "expected": "pass"
+    },
+    {
+      "id": "blocked-claims-recorded",
+      "claim": "Solved-memory, novelty, enterprise-readiness, and market-validation claims are blocked.",
+      "check": "docs/claim-boundaries.md and u27/BOUNDARY_REGISTER.md block solved AI memory, unsupported novelty, enterprise-ready, and market-validated claims.",
+      "expected": "pass"
+    },
+    {
+      "id": "validation-log-handoff-delta",
+      "claim": "Validation log records multiple runs where Knowledge Readiness changed the handoff.",
+      "check": "docs/validation-log.md contains at least five Pass rows with Handoff Changed? = Yes.",
+      "expected": "pass"
+    },
+    {
+      "id": "manifest-json-valid",
+      "claim": "Knowledge readiness manifest parses as JSON.",
+      "check": "python3 -m json.tool u27/knowledge_readiness_manifest.json succeeds.",
+      "expected": "pass"
+    },
+    {
+      "id": "public-surface-scrubbed",
+      "claim": "Public package files do not expose internal names, local paths, or private-draft release language.",
+      "check": "python3 scripts/verify_public_release.py succeeds.",
+      "expected": "pass"
+    }
+  ]
+}

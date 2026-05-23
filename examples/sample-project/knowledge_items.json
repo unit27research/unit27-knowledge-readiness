@@ -1,0 +1,29 @@
+{
+  "packet_id": "sample-project-knowledge-readiness",
+  "scenario": "Customer success onboarding and AI-assisted support handoff",
+  "items": [
+    {
+      "id": "C-01",
+      "claim": "Refunds over $500 require founder approval.",
+      "source": "Old onboarding doc",
+      "target_use": ["onboarding", "automation"],
+      "conflicts_with": ["C-02"]
+    },
+    {
+      "id": "C-03",
+      "claim": "Enterprise accounts should never receive automated refund replies.",
+      "source": "Founder meeting note",
+      "target_use": ["onboarding", "automation"],
+      "owner": "Founder"
+    },
+    {
+      "id": "C-08",
+      "claim": "New CSM should shadow three escalation calls before replying solo.",
+      "source": "Support lead instruction",
+      "target_use": ["onboarding", "task"],
+      "owner": "Support lead",
+      "verified": true,
+      "actionable": true
+    }
+  ]
+}
