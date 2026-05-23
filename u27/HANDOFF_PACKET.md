@@ -26,7 +26,7 @@ Ship Knowledge Readiness as an initial public Unit27 field kit positioned betwee
 - Claims of market validation
 - Claims of enterprise readiness
 - Renumbering existing Unit27 public kit structural classes
-- Publishing internal validation notes, local paths, or private workflow names
+- Publishing source-specific validation notes, local paths, or non-public workflow names
 
 ## Acceptance Checks
 
@@ -34,7 +34,7 @@ Ship Knowledge Readiness as an initial public Unit27 field kit positioned betwee
 - README states `SOURCE_STATUS: PUBLIC_RELEASE`.
 - Suite integration doc preserves existing public kit structural IDs.
 - Boundary register blocks solved-memory, novelty, market-validation, and enterprise-readiness claims.
-- Validation log includes multiple handoff-changing tests without exposing private run details.
+- Validation log includes multiple handoff-changing tests without exposing source-specific run details.
 - JSON files parse.
 - `scripts/verify_public_release.py` passes.
 - `scripts/verify_wheel.py` passes against a freshly built wheel.

@@ -30,15 +30,15 @@
     },
     {
       "id": "KR-PR-003",
-      "claim": "Internal tests show Knowledge Readiness changed handoffs across multiple workflow types.",
+      "claim": "Package tests show Knowledge Readiness changed handoffs across multiple workflow types.",
       "source": "docs/validation-log.md",
       "readiness_status": "source-anchored",
       "allowed_use": ["public proof packet", "release notes"],
       "blocked_use": ["market validation claim", "enterprise-readiness claim"],
       "owner_or_reviewer": "Proof reviewer",
       "review_trigger": "Before claiming external validation",
-      "handoff_impact": "Handoff may cite internal validation, but must not claim market validation.",
-      "notes": "Internal validation supports release, not category dominance."
+      "handoff_impact": "Handoff may cite package validation, but must not claim market validation.",
+      "notes": "Package validation supports release, not category dominance."
     },
     {
       "id": "KR-PR-004",

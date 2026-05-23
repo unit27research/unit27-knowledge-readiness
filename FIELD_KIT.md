@@ -30,7 +30,7 @@ Use the smallest status that is true.
 | verified | Checked against current source material or owner confirmation | internal planning, reusable context |
 | role-ready | Safe to teach or reuse for a specific role or workflow | onboarding tracks, role guidance |
 | action-ready | Safe to drive a next action after normal approval gates | tasks, handoffs, automations |
-| restricted | Useful but sensitive, private, or not for broad reuse | local-only guidance |
+| restricted | Useful but sensitive, confidential, or not for broad reuse | local-only guidance |
 | disputed | Conflicting sources or unresolved uncertainty exist | no action without review |
 | expired | Previously useful, now stale or superseded | archive; do not reuse as current |
 
@@ -87,4 +87,3 @@ Weak handoff impact:
 Pass if the audit makes the downstream handoff safer, clearer, or more useful.
 
 Fail if the audit does not change what a person or agent should do next.
-

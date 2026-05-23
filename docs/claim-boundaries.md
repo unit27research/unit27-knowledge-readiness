@@ -20,7 +20,7 @@
 
 Knowledge Readiness is a Unit27 field-kit layer for checking whether internal knowledge is true, current, role-safe, action-safe, disputed, restricted, or expired before it becomes AI memory, onboarding material, workflow automation context, or execution handoff.
 
-## Internal Rule
+## Public Wording Rule
 
 If the claim sounds like a product category, narrow it.
 

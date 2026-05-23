@@ -2,6 +2,22 @@
 
 ## U27-S08 Knowledge Readiness
 
+### v0.1.1
+
+Status: public wording cleanup
+
+Date: 2026-05-23
+
+## Summary
+
+This patch tightens public wording after release review:
+
+- Replaces behind-the-scenes validation language with package-validation language.
+- Removes ambiguous behind-the-scenes framing from public docs where it does not describe the subject matter.
+- Keeps claim boundaries against solved-memory, novelty, market-validation, and enterprise-readiness claims.
+
+### v0.1.0
+
 Status: initial public release
 
 Date: 2026-05-23

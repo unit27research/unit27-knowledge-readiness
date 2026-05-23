@@ -14,7 +14,7 @@ Which parts of this context are safe to teach, remember, hand off, automate, or 
 | --- | --- | --- |
 | Suite placement between Context and Handoff | verified | Use as `OPERATING_POSITION: 03/08` while preserving `U27-S08` as structural class. |
 | Solved-memory claim | disputed | Block from public language. |
-| Internal validation evidence | source-anchored | Use as internal evidence only; do not call it market validation. |
+| Package validation evidence | source-anchored | Use as package evidence only; do not call it market validation. |
 | Replacement of neighboring kits | disputed | Block from positioning. |
 | CLI-backed field-kit package | action-ready | Include in the suite after tests, public verifier, and wheel verifier pass. |
 

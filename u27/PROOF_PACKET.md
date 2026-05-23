@@ -19,7 +19,7 @@ This public release includes a runnable CLI, unit tests, public sample input, ge
 
 ## Proof Claim
 
-Internal validation supports this limited claim:
+Package validation supports this limited claim:
 
 > Knowledge Readiness can change downstream handoffs by blocking premature public claims, preventing source-anchored context from becoming action authorization, adding owner-review steps, and blocking unsafe onboarding or automation.
 

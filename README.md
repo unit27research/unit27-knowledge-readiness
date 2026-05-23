@@ -80,7 +80,7 @@ Use the smallest status that is true.
 | `verified` | Checked against current source material or owner confirmation. | Internal planning and reusable context. |
 | `role-ready` | Safe to teach or reuse for a specific role or workflow. | Onboarding tracks and role guidance. |
 | `action-ready` | Safe to drive a next action after normal approval gates. | Tasks, handoffs, and automations. |
-| `restricted` | Useful but sensitive, private, or not for broad reuse. | Local-only guidance. |
+| `restricted` | Useful but sensitive, confidential, or not for broad reuse. | Local-only guidance. |
 | `disputed` | Conflicting sources or unresolved uncertainty exist. | No action without review. |
 | `expired` | Previously useful, now stale or superseded. | Archive; do not reuse as current. |
 
@@ -167,7 +167,7 @@ Knowledge Readiness has been tested against:
 - career-positioning handoff
 - suite-inclusion decision
 - outbound-message review
-- internal source-of-truth update
+- source-of-truth update
 - outreach-operations handoff
 - pipeline rebuild handoff
 - claim-discipline review
@@ -202,7 +202,7 @@ Knowledge Readiness does not:
 5. Replace Boundary Engine
 6. Certify legal, security, compliance, or production truth
 7. Publish a source as verified just because it exists
-8. Turn internal validation into market validation
+8. Turn package validation into market validation
 
 ## Verification
 
@@ -226,7 +226,7 @@ For public use:
 4. Confirm every public claim is listed in `u27/BOUNDARY_REGISTER.md`.
 5. Confirm examples show handoff delta, not just labeling.
 6. Do not claim novelty, solved memory, market validation, or enterprise governance.
-7. Keep internal validation separate from public proof.
+7. Keep package validation separate from public proof.
 
 ## License
 

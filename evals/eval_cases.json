@@ -33,7 +33,7 @@
     },
     {
       "id": "public-surface-scrubbed",
-      "claim": "Public package files do not expose internal names, local paths, or private-draft release language.",
+      "claim": "Public package files do not expose source-specific names, local paths, or non-public draft language.",
       "check": "python3 scripts/verify_public_release.py succeeds.",
       "expected": "pass"
     }

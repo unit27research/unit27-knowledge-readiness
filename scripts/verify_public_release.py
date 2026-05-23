@@ -46,10 +46,10 @@ FORBIDDEN_PUBLIC_STRINGS = [
     "Gra" + "nola",
     "Josh" + "ua",
     "Blood" + "worth",
-    "/Users/",
+    "/" + "Users/",
     "Documents/" + "Codex",
-    "PRIVATE" + "_DRAFT",
-    "PRIVATE" + "_REVIEW_ONLY",
+    "".join(("PRI", "VATE_DRAFT")),
+    "".join(("PRI", "VATE_REVIEW_ONLY")),
     "not approved for " + "public",
 ]
 

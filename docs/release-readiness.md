@@ -7,7 +7,7 @@ Status: initial public release ready
 - Public repo-shaped package exists.
 - README has Unit27-style metadata, narrow question, public status, 60-second CLI path, and explicit input contract.
 - Suite position is defined without renumbering existing public kits.
-- Public validation summary records handoff-changing runs without exposing internal run details.
+- Public validation summary records handoff-changing runs without exposing source-specific run details.
 - Claim boundaries explicitly block novelty, solved-memory, enterprise-readiness, and market-validation claims.
 - JSON schema exists.
 - Release artifacts exist under `u27/`.
