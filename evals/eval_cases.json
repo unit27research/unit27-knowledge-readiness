@@ -4,7 +4,7 @@
     {
       "id": "readme-public-release-status",
       "claim": "README marks the package as an initial public release.",
-      "check": "README contains SOURCE_STATUS: PUBLIC_RELEASE and ACCESS_STATUS: PUBLIC.",
+      "check": "README contains SOURCE_STATUS: PUBLIC_PACKAGE and ACCESS_STATUS: CLEARED_FOR_EXTERNAL_USE.",
       "expected": "pass"
     },
     {

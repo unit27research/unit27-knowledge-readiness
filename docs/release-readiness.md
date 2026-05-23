@@ -22,7 +22,7 @@ Status: initial public release ready
 Public release is acceptable only if:
 
 1. `python3 scripts/verify_public_release.py` passes.
-2. README keeps `SOURCE_STATUS: PUBLIC_RELEASE`.
+2. README keeps `SOURCE_STATUS: PUBLIC_PACKAGE`.
 3. `docs/suite-integration.md` preserves `U27-S08` and `OPERATING_POSITION: 03/08`.
 4. `u27/BOUNDARY_REGISTER.md` blocks solved-memory, novelty, market-validation, and enterprise-readiness claims.
 5. Validation examples show actual handoff changes.

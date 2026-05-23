@@ -97,8 +97,8 @@ def main() -> int:
     boundaries = read("u27/BOUNDARY_REGISTER.md")
     validation = read("docs/validation-log.md")
 
-    require("SOURCE_STATUS: PUBLIC_RELEASE" in readme, "README missing public source status", failures)
-    require("ACCESS_STATUS: PUBLIC" in readme, "README missing public access status", failures)
+    require("SOURCE_STATUS: PUBLIC_PACKAGE" in readme, "README missing public source status", failures)
+    require("ACCESS_STATUS: CLEARED_FOR_EXTERNAL_USE" in readme, "README missing public access status", failures)
     require("U27-S08" in readme, "README missing U27-S08 structural class", failures)
     require("OPERATING_POSITION: 03/08" in readme, "README missing operating position 03/08", failures)
     require("requires-python = \">=3.10\"" in pyproject, "pyproject must require Python 3.10+", failures)

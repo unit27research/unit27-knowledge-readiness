@@ -2,15 +2,9 @@
 
 Purpose: provide the exact suite-index change for incorporating Knowledge Readiness into `unit27-field-kit-suite`.
 
-## Operating Sequence Change
+## Operating Sequence
 
-Replace:
-
-```text
-Stack Engine -> Context Engine -> Handoff Engine -> Eval Bench -> Proof Ledger -> Boundary Engine -> u27-check
-```
-
-With:
+Use:
 
 ```text
 Stack Engine -> Context Engine -> Knowledge Readiness -> Handoff Engine -> Eval Bench -> Proof Ledger -> Boundary Engine -> u27-check

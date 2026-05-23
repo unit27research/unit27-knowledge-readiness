@@ -31,7 +31,7 @@ Ship Knowledge Readiness as an initial public Unit27 field kit positioned betwee
 ## Acceptance Checks
 
 - README uses `U27-S08` and `OPERATING_POSITION: 03/08`.
-- README states `SOURCE_STATUS: PUBLIC_RELEASE`.
+- README states `SOURCE_STATUS: PUBLIC_PACKAGE`.
 - Suite integration doc preserves existing public kit structural IDs.
 - Boundary register blocks solved-memory, novelty, market-validation, and enterprise-readiness claims.
 - Validation log includes multiple handoff-changing tests without exposing source-specific run details.

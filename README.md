@@ -1,6 +1,6 @@
 # U27-S08 // Knowledge Readiness
 
-`PUBLIC_RELEASE // INITIAL_FIELD_KIT`
+`PUBLIC_PACKAGE // FIELD_KIT`
 
 Knowledge Readiness classifies internal knowledge before it becomes AI memory, onboarding material, workflow automation context, agent handoff material, or public proof.
 
@@ -16,8 +16,8 @@ REF_ID: U27-S08-KNOWLEDGE-READINESS
 
 ## Release Status
 
-`SOURCE_STATUS: PUBLIC_RELEASE`
-`ACCESS_STATUS: PUBLIC`
+`SOURCE_STATUS: PUBLIC_PACKAGE`
+`ACCESS_STATUS: CLEARED_FOR_EXTERNAL_USE`
 
 This repository is an initial public Unit27 field kit.
 
